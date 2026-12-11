@@ -4,14 +4,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Website</title>
+    <title> Christian| Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <h1>Hello, GitHub Pages!</h1>
 
-    <p>Welcome to my first website.</p>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Christian<span>.</span></a>
 
-    <p>I am learning HTML, CSS, Git and GitHub.</p>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="assignments/week01-git.html">Git & GitHub</a></li>
+                <li><a href="assignments/week01-editor.html">Code Editor</a></li>
+                <li><a href="assignments/week02-website.html">Website Project</a></li>
+                <li><a href="public-speaking.html">Public Speaking</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="intro-label">WELCOME TO MY DOCUMENTATION WEBSITE</p>
+
+                <h1>Hello, I'm </span> HAVUGIMANA Christian</span>.</h1>
+
+                <h2>Student | Aspiring Professional | Lifelong Learner</h2>
+
+                <p>
+                    I am an Analytical Chemistry student at the University of Rwanda
+                    with an interest in science, technology, research, and community
+                    development. This website documents my learning journey,
+                    assignments, projects, and public speaking experience.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="about.html" class="btn">Learn More About Me</a>
+                    <a href="assignments/week01-git.html" class="btn btn-outline">
+                        Explore My Work
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+    <img src="images/profile.jpg"
+         alt="Profile photograph of HAVUGIMANA Christian"
+         class="profile-photo">
+</div>
+        </section>
+
+        <section class="learning-section">
+            <h2>Explore My Learning Journey</h2>
+            <p class="section-intro">
+                Follow my progress through the different areas of this programme.
+            </p>
+
+            <div class="learning-grid">
+                <article class="learning-card">
+                    <h3>Git & GitHub</h3>
+                    <p>Learn how I set up Git, connected GitHub, and managed my project.</p>
+                    <a href="assignments/week01-git.html">Read documentation →</a>
+                </article>
+
+                <article class="learning-card">
+                    <h3>Code Editor</h3>
+                    <p>Explore my experience installing and setting up Visual Studio Code.</p>
+                    <a href="assignments/week01-editor.html">Read documentation →</a>
+                </article>
+
+                <article class="learning-card">
+                    <h3>Website Development</h3>
+                    <p>Follow the steps I used to create and publish this website.</p>
+                    <a href="assignments/week02-website.html">Read documentation →</a>
+                </article>
+
+                <article class="learning-card">
+                    <h3>Public Speaking</h3>
+                    <p>Read my reflections and lessons from Toastmasters sessions.</p>
+                    <a href="public-speaking.html">View my reflections →</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Christian | Personal Documentation Website</p>
+        <p>Built as part of my learning journey.</p>
+    </footer>
+
 </body>
 </html>

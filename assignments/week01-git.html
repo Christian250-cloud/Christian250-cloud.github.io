@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git and GitHub | HAVUGIMANA Christian</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="../index.html" class="logo">
+                HAVUGIMANA Christian<span>.</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="week01-git.html">Git & GitHub</a></li>
+                <li><a href="week01-editor.html">Code Editor</a></li>
+                <li><a href="week02-website.html">Website Project</a></li>
+                <li><a href="../public-speaking.html">Public Speaking</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+              <h1>Git and GitHub Setup</h1>
+            <p>My experience setting up Git and connecting it to GitHub.</p>
+        </section>
+
+        <section class="about-section">
+
+            <article class="about-card">
+                <h2>1. The Assignment</h2>
+                <p>
+                    The task required me to install Git, configure my identity,
+                    create an SSH key, connect GitHub, create a public repository,
+                    and learn how to track and upload project files.
+                </p>
+            </article>
+
+            <article class="about-card">
+                <h2>2. What I Did</h2>
+
+                <h3>Step 1: Configure Git</h3>
+                <p>I configured my Git username and email address.</p>
+
+                <pre><code>git config --global user.name "Christian250-cloud"
+git config --global user.email "havugimanachristian@gmail.com"</code></pre>
+
+                <h3>Step 2: Generate an SSH key</h3>
+                <p>I generated an SSH key to authenticate with GitHub.</p>
+
+                <pre><code>ssh-keygen -t ed25519 -C "havugimanachristian@gmail.com"</code></pre>
+
+                <h3>Step 3: Connect to GitHub</h3>
+                <p>I added my public SSH key to my GitHub account and tested the connection.</p>
+
+                <pre><code>ssh -T git@github.com</code></pre>
+
+                <h3>Step 4: Clone my repository</h3>
+                <p>I created a public repository named Christian250-cloud.github.io
+                   and cloned it to my computer.</p>
+
+                <pre><code>git clone git@github.com:Christian250-cloud/Christian250-cloud.github.io.git</code></pre>
+
+                <h3>Step 5: Create and commit a file</h3>
+                <p>I created my first HTML page and committed it to Git.</p>
+
+                <pre><code>git commit -m "Create my first webpage"</code></pre>
+
+                <h3>Step 6: View commit history</h3>
+                <p>I used the following command to view my commit history.</p>
+
+                <pre><code>git log --oneline</code></pre>
+
+            </article>
+
+            <article class="about-card">
+                <h2>3. Problems and Solutions</h2>
+                <p>
+                    During my first attempt to push my work to GitHub,
+                    I encountered an SSH connection timeout on port 22.
+                    I then configured SSH to connect through port 443.
+                </p>
+                <p>
+                    I learned that connection problems can be caused by
+                    network restrictions and do not always mean that
+                    the SSH key is incorrect.
+                </p>
+                <p><strong>Note:</strong> Add the final result of your
+                   connection test and push after confirming they work.</p>
+            </article>
+
+            <article class="about-card">
+                <h2>4. What I Learned</h2>
+                <p>
+                    I learned how Git tracks changes in files and how
+                    GitHub stores projects online. I also gained practical
+                    experience configuring SSH authentication, creating
+                    repositories, cloning projects, and committing changes.
+                </p>
+            </article>
+
+            <article class="about-card">
+                <h2>5. Files and References</h2>
+                <ul>
+                    <li>My GitHub repository</li>
+                    <li>Git terminal screenshots</li>
+                    <li>GitHub SSH settings screenshot</li>
+                    <li>Git commit history screenshot</li>
+                    <li>Official Git documentation</li>
+                </ul>
+            </article>
+
+        </section>
+    </main>
+
+    <footer>
+/* DOCUMENTATION PAGE SPACING */
+
+.about-section {
+    max-width: 1050px;
+    margin: 55px auto;
+    padding: 0 35px;
+    gap: 28px;
+}
+
+.about-card {
+    padding: 35px 40px;
+    line-height: 1.8;
+}
+
+.about-card h2 {
+    margin-bottom: 20px;
+    font-size: 23px;
+}
+
+.about-card h3 {
+    color: #10243e;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+.about-card p {
+    max-width: 65ch;
+    margin-bottom: 16px;
+    line-height: 1.9;
+}
+
+.about-card li {
+    margin-bottom: 10px;
+    line-height: 1.8;
+}
+
+.about-card pre {
+    background: #10243e;
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 15px 0 25px;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.about-card code {
+    font-size: 14px;
+}
+
+@media (max-width: 700px) {
+    .about-section {
+        padding: 0 16px;
+    }
+
+    .about-card {
+        padding: 25px 22px;
+    }
+}
+
+        <p>© 2026 HAVUGIMANA Christian</p>
+        <p>Personal Documentation Website</p>
+    </footer>
+
+</body>
+</html>
